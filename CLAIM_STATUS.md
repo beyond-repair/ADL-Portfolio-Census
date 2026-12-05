@@ -3,7 +3,7 @@
 **Classification:** RESEARCH (governance census tool)
 **Claim Level:** ≤ 1 (deterministic structure over locked 2026-09-04 snapshot)
 **Status:** RUNNABLE SKETCH — NOT A LIVE CRAWLER OR COMPLETENESS PROOF
-**Last Verified:** 2026-11-28
+**Last Verified:** 2026-12-05 (Sweep-2026-12-05 random selection)
 **Governing source:** [ADL-Governance](https://github.com/beyond-repair/ADL-Governance)
 
 ## Allowed claims
@@ -28,7 +28,8 @@
 
 - README.md explicitly states RESEARCH / Claim ≤1 / locked snapshot / not live completeness.
 - Tree: census/engine.py, inventory.py, tests/test_census.py, .github/workflows/ci.yml, docs/SWEEP-227.md.
-- No CLAIM_STATUS.md prior to this pass.
+- CLAIM_STATUS.md present and refreshed this cycle.
 - Aligns with CLAIM_VALIDATION policy (default Level 1 for structural/software; no physics claims).
+- 2026-12-05 sweep: live tree inspection (SHA 48511878), CI workflow present, tests present. Termination conditions MET for RESEARCH class. No code changes required. History preserved. No unsupported claims.
 
 **GitHub archive flag:** not set (operator-only).
